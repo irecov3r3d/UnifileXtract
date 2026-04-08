@@ -1,0 +1,8 @@
+{
+  "name": "Universal File Extractor",
+  "description": "Extract text and speech from various file formats including PDF, DOCX, Audio, Video, and ZIP archives using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
